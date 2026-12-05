@@ -13,6 +13,8 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/tenir-dev/tenir"><b>Source</b></a>
+  &nbsp;·&nbsp;
   <a href="https://tenir.dev"><b>Website</b></a>
   &nbsp;·&nbsp;
   <a href="https://tenir.dev/#in-action"><b>Watch the films</b></a>
@@ -46,7 +48,7 @@ Kubernetes · Argo CD · Agent Substrate · gVisor · AX
 
 ### Where it stands
 
-Tenir is in private alpha, and its source opens under Apache-2.0 with the public release.
+Tenir is open source under Apache-2.0, and in alpha. The code, the documentation and the releases are in [tenir-dev/tenir](https://github.com/tenir-dev/tenir).
 
 Running AI agents on Kubernetes? **[Request early access](https://tenir.dev/#contact).**
 
